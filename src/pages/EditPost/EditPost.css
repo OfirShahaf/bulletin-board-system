@@ -1,0 +1,82 @@
+.edit-post-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.edit-post-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.edit-post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.form-group,
+.form-group-inline {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label,
+.form-group-inline label {
+  margin-bottom: 0.5rem;
+  text-align: right;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group-inline input {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.form-group-inline > div {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.small-field input,
+.small-field select {
+  width: 25%;
+}
+
+.title-input.readonly {
+  background-color: #eee;
+  cursor: not-allowed;
+}
+
+.buttons-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+
+.cancel-button,
+.submit-button {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cancel-button {
+  background-color: #f44336;
+}
+
+.submit-button {
+  background-color: #4CAF50;
+  color: white;
+}

@@ -1,0 +1,118 @@
+/* ManageBoard.css */
+.manage-board-container {
+  background-color: #f9f9f9;
+  padding: 2rem;
+  border-radius: 10px;
+  direction: rtl;
+}
+
+.manage-board-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 3rem;
+}
+
+.manage-board-actions {
+  display: flex;
+  justify-content: right;
+  gap: 5rem;
+  margin-bottom: 3rem;
+}
+
+.manage-button,
+.preview-button {
+  background-color: #3b82f6;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.preview-button {
+  background-color: #3b82f6;
+}
+
+.manage-button:hover,
+.preview-button:hover {
+  background-color: #3b82f6;
+}
+
+.manage-board-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+  direction: rtl;
+}
+
+.manage-board-table th,
+.manage-board-table td {
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.manage-board-table th {
+  background-color: #3b82f6;
+  color: white;
+  font-weight: bold;
+}
+
+.manage-board-table td {
+  background-color: #e7edf9;
+  font-size: 0.875rem;
+}
+
+.manage-board-options.horizontal {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.option-button {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.75rem;
+  border-radius: 5px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.option-button:hover {
+  background-color: #3b82f6;
+}
+
+.manage-board-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.delete-button {
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.delete-button:hover {
+  background-color: #b91c1c;
+}
+
+/* Compact column widths */
+.manage-board-table th:nth-child(3),
+.manage-board-table td:nth-child(3),
+.manage-board-table th:nth-child(6),
+.manage-board-table td:nth-child(6) {
+  width: 80px;
+}
