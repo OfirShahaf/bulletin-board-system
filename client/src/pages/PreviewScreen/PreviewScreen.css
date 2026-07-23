@@ -1,0 +1,79 @@
+/* מסך נקי ללא סקרול */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: white;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* מעטפת שממרכזת את התוכן */
+.preview-wrapper {
+  width: 100vw;
+  height: 100vh;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* קונטיינר של התמונה והסרגל יחד */
+.figure {
+  position: relative;        /* כדי שהסרגל יהיה מוחלט ביחס לתמונה */
+  display: inline-block;
+  line-height: 0;            /* מבטל רווחים סביב inline-block */
+}
+
+/* הסרגל – מעל התמונה וברוחב התמונה */
+.toolbar {
+  position: absolute;
+  left: 0;
+  right: 0;                  /* יחד עם left:0 -> רוחב זהה לרוחב התמונה */
+  top: 0;
+  height: 36px;
+  background: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;   /* האייקונים באמצע */
+  z-index: 5;                /* מעל התמונה */
+  border-radius: 0;          /* כמו אצלך הישן */
+}
+
+/* X בצד שמאל */
+.close-button {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+/* אייקוני הניווט */
+.icon {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+/* התמונה – יחס מקורי, מסך מלא, בלי חיתוך */
+.main-image {
+  display: block;
+  height: 100vh;     /* מסך מלא */
+  width: auto;
+  max-width: 100vw;  /* לא לעבור את המסך ברוחב */
+  object-fit: contain;
+  user-select: none;
+}
+
+
+

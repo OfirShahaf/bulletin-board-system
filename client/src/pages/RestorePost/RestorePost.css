@@ -1,0 +1,87 @@
+/* RestorePost.css */
+
+/* עיצוב כללי לקונטיינר של טופס שיחזור מודעה */
+.restore-post-container {
+  max-width: 600px; /* הגבלה לרוחב מקסימלי */
+  margin: 40px auto; /* ריווח עליון ותחתון ומרכוז אופקי */
+  padding: 20px; /* ריווח פנימי */
+  background-color: #fff; /* רקע לבן */
+  border-radius: 10px; /* פינות מעוגלות */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* הצללה עדינה */
+}
+
+/* כותרת הדף */
+.restore-post-title {
+  text-align: center; /* יישור למרכז */
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 30px; /* ריווח מתחת לכותרת */
+}
+
+/* עיצוב טופס שיחזור מודעה */
+.restore-post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* ריווח בין קבוצות שדות */
+}
+
+/* עיצוב קבוצות שדות בטופס */
+.form-group,
+.form-group-inline {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* ריווח בין תווית לשדה */
+}
+
+/* עיצוב שדות טקסט, תאריך, זמן, מספר ורשימות נפתחות */
+input[type="text"],
+input[type="date"],
+input[type="time"],
+input[type="number"],
+select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* עיצוב שדות לקריאה בלבד */
+input[readonly],
+input[type="text"].readonly {
+  background-color: #f1f1f1;
+  cursor: not-allowed; /* סמן "לא פעיל" */
+}
+
+/* שדות קטנים: גודל מותאם לשדות קצרים */
+.small-field input,
+.small-field select,
+.form-group.duration select,
+.form-group.duration input {
+  width: 25%;
+}
+
+/* סידור כפתורים בשורה עם ריווח */
+.buttons-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+/* כפתור אישור */
+.submit-button {
+  background-color: #4CAF50; /* ירוק */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* כפתור ביטול */
+.cancel-button {
+  background-color: #f44336; /* אדום */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}

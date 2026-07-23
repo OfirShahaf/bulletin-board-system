@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# React production build
+client/build/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+client/.env
+server/.env
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor folders
+.vscode/
+.vs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives and temporary files
+*.zip
+*.rar
+*.7z
+*.tmp
+*.temp
+
+# Runtime bulletin-board content
+server/public/images/*
+server/data/posts.json
+
+# Keep empty images folder in Git
+!server/public/images/.gitkeep

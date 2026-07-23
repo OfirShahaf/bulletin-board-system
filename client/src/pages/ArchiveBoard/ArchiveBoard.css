@@ -1,0 +1,126 @@
+/* ArchiveBoard.css */
+
+/* סגנון כללי לקונטיינר של מסך הארכיון */
+.archive-board-container {
+  padding: 24px;
+  background-color: #f2f2f2;
+  min-height: 100vh; /* מבטיח שהתצוגה תמלא את כל גובה המסך */
+}
+
+/* כותרת עמוד הארכיון */
+.archive-board-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+/* טבלת הארכיון */
+.archive-board-table {
+  margin: 0 auto; /* ממרכז את הטבלה */
+  border-collapse: collapse;
+  width: 80%; /* רוחב טבלה */
+  background-color: white;
+  text-align: center;
+}
+
+/* עיצוב כותרות הטבלה */
+.archive-board-table th {
+  background-color: #2f54eb; /* כחול כהה */
+  color: white;
+  padding: 12px;
+}
+
+/* עיצוב תאים בטבלה */
+.archive-board-table td {
+  padding: 10px;
+  border-top: 1px solid #ccc; /* גבול עליון דק */
+}
+
+/* כפתור תצוגה מקדימה */
+.preview-button {
+  background-color: #3b82f6; /* כחול */
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* כפתור שחזור מודעה */
+.restore-button {
+  background-color: #28a745; /* ירוק */
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* כפתור מחיקה לצמיתות */
+.archive-delete-button {
+  background-color: #dc3545; /* אדום */
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* כפתור חזרה למסך ניהול */
+.back-button {
+  background-color: #6c757d; /* אפור */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* שכבת רקע לתצוגה מקדימה */
+.preview-overlay {
+  position: fixed;
+  inset: 0; /* כל המסך */
+  background-color: rgba(0, 0, 0, 0.85); /* שחור שקוף */
+  z-index: 9999; /* מופיע מעל שאר האלמנטים */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* קונטיינר של התמונה בתצוגה מקדימה */
+.preview-container {
+  position: relative;
+  width: 80vw; /* רוחב של 80% מהמסך */
+  height: auto;
+  max-height: 90vh; /* גובה מרבי */
+}
+
+/* התמונה עצמה בתצוגה מקדימה */
+.preview-image {
+  width: 90%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: contain;
+  display: block;
+}
+
+/* כפתור סגירת תצוגה מקדימה */
+.close-preview-button {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 10000; /* מופיע מעל התמונה */
+}
+
+/* עיצוב תחתית המסך (footer) */
+.archive-board-footer {
+  display: flex;
+  justify-content: center; /* מרכז את הכפתור */
+  margin-top: 24px;
+}
+
+

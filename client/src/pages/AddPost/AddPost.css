@@ -1,0 +1,125 @@
+/* AddPost.css */
+
+/* הקונטיינר הראשי של טופס ההוספה */
+.add-post-container {
+  max-width: 600px; /* רוחב מקסימלי */
+  margin: 40px auto; /* ריווח מהקצוות ומרכז אוטומטית */
+  padding: 20px; /* ריווח פנימי */
+  background-color: #fff; /* רקע לבן */
+  border-radius: 10px; /* פינות מעוגלות */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* צל עדין */
+}
+
+/* כותרת הטופס */
+.add-post-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+/* סידור כלל שדות הטופס בטור */
+.add-post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* רווח בין אלמנטים */
+}
+
+/* סגנון לשדה בודד או שדה בשורה */
+.form-group,
+.form-group-inline {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* סידור האלמנט של קובץ */
+.align-file-input {
+  align-items: flex-start;
+}
+
+/* סידור שורת קובץ: שם קובץ + כפתור */
+.file-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* עיצוב כפתור לבחירת קובץ */
+.file-button {
+  background-color: #ddd;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* שדה טקסט לקריאה בלבד */
+.title-input.readonly {
+  width: 50%;
+  background-color: #f1f1f1;
+  cursor: not-allowed;
+}
+
+/* תצוגת שם קובץ שנבחר */
+.file-name-display {
+  flex: 1;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+}
+
+/* עיצוב שדות קלט בסיסיים */
+input[type="text"],
+input[type="date"],
+input[type="time"],
+input[type="number"],
+select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* עיצוב שדות לקריאה בלבד */
+input[type="text"]:read-only {
+  background-color: #f1f1f1;
+  cursor: not-allowed;
+}
+
+/* קביעת גודל קטן לשדות זמן ודירוג */
+.small-field input,
+.small-field select,
+.form-group.duration select,
+.form-group.duration input {
+  width: 25%;
+}
+
+/* שורת כפתורי שליחה וביטול */
+.buttons-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+/* כפתור שליחה */
+.submit-button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* כפתור ביטול */
+.cancel-button {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+

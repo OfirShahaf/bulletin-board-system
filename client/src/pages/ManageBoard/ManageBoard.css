@@ -1,0 +1,132 @@
+/* הגדרת קונטיינר כללי לעמוד ניהול */
+.manage-board-container {
+  background-color: #f9f9f9; /* רקע אפור בהיר */
+  padding: 2rem;             /* ריווח פנימי */
+  border-radius: 10px;       /* פינות מעוגלות */
+  direction: rtl;            /* יישור לימין */
+}
+
+/* כותרת ראשית לעמוד */
+.manage-board-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 3rem;
+}
+
+/* סידור כפתורים בראש הדף */
+.manage-board-actions {
+  display: flex;
+  justify-content: right;  /* יישור הכפתורים לימין */
+  gap: 5rem;                /* רווח בין הכפתורים */
+  margin-bottom: 3rem;
+}
+
+/* עיצוב כללי לכפתורי הפעולה */
+.manage-button,
+.preview-button {
+  background-color: #2563eb; /* כחול */
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+/* הבטחה שגם כפתור תצוגה מקדימה יהיה כחול */
+.preview-button {
+  background-color: #2563eb;
+}
+
+/* אפקט מעבר של hover */
+.manage-button:hover,
+.preview-button:hover {
+  background-color: #1e40af; /* כחול כהה יותר */
+}
+
+/* טבלת מודעות */
+.manage-board-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+  direction: rtl; /* יישור לימין */
+}
+
+/* תאים בכותרת ובגוף הטבלה */
+.manage-board-table th,
+.manage-board-table td {
+  border: 1px solid #cccccc;
+  padding: 0.5rem;
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* עיצוב שורת כותרת */
+.manage-board-table th {
+  background-color: #3b82f6;
+  color: white;
+  font-weight: bold;
+}
+
+/* עיצוב תוכן הטבלה */
+.manage-board-table td {
+  background-color: #e7edf9;
+  font-size: 0.875rem;
+}
+
+/* כפתורי אפשרויות (עריכה / ארכיון) */
+.manage-board-options.horizontal {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap; /* תמיכה בגלישה במובייל */
+}
+
+/* עיצוב כפתורי עריכה וארכיון */
+.option-button {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.75rem;
+  border-radius: 5px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.option-button:hover {
+  background-color: #2563eb;
+}
+
+/* אזור תחתון עם כפתור מחיקה */
+.manage-board-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+/* עיצוב כפתור מחיקת מודעות */
+.delete-button {
+  background-color: #dc2626; /* אדום */
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.delete-button:hover {
+  background-color: #b91c1c; /* אדום כהה */
+}
+
+/* עיצוב עמודות קומפקטיות (דירוג + משך) */
+.manage-board-table th:nth-child(3),
+.manage-board-table td:nth-child(3),
+.manage-board-table th:nth-child(6),
+.manage-board-table td:nth-child(6) {
+  width: 80px;
+}
+
