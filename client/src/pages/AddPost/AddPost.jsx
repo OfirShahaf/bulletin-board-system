@@ -1,10 +1,9 @@
+import { API_BASE } from '../../config';
 import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import './AddPost.css';
 
 // כתובת בסיס ל-API
-const API_BASE =
-  process.env.REACT_APP_SERVER_URL || 'http://localhost:4000';
 
 function AddPost() {
   const [title, setTitle] = useState('');

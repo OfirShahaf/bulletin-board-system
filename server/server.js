@@ -7,6 +7,17 @@ const multer = require('multer');
 const app = express();
 const PORT = 4000;
 
+const dataDirectory = path.join(__dirname, 'data');
+const postsFilePath = path.join(dataDirectory, 'posts.json');
+
+if (!fs.existsSync(dataDirectory)) {
+  fs.mkdirSync(dataDirectory, { recursive: true });
+}
+
+if (!fs.existsSync(postsFilePath)) {
+  fs.writeFileSync(postsFilePath, '[]', 'utf8');
+}
+
 const imagesDirectory = path.join(
   __dirname,
   'public',
@@ -74,7 +85,7 @@ app.use(express.json());
 app.use('/images', express.static(path.join(__dirname, 'public', 'images')));
 
 // הגשת React build (לאחר `cd client && npm run build`)
-app.use(express.static(path.join(__dirname, 'client', 'build')));
+app.use(express.static(path.join(__dirname, '..', 'client', 'build')));
 
 // ===== פונקציה למחיקת מודעות שפג תוקפן =====
 function removeExpiredPosts() {

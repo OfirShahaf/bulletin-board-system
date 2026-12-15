@@ -1,3 +1,4 @@
+import { API_BASE } from '../../config';
 import React, { useState, useEffect } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import './EditPost.css';
@@ -17,7 +18,7 @@ function EditPost() {
   const { title: postTitle } = useParams();
 
   useEffect(() => {
-    fetch('http://localhost:4000/posts')
+    fetch(`${API_BASE}/posts`)
       .then(res => res.json())
       .then(posts => {
         const post = posts.find(p => p.title === postTitle);
@@ -65,7 +66,7 @@ function EditPost() {
     };
 
     try {
-      const res = await fetch(`http://localhost:4000/posts/${encodeURIComponent(postTitle)}`, {
+      const res = await fetch(`${API_BASE}/posts/${encodeURIComponent(postTitle)}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(updatedPost)

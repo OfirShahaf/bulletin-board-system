@@ -1,70 +1,68 @@
-# Getting Started with Create React App
+# Bulletin Board System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A small internal web application for managing visual content shown on shared factory displays.
 
-## Available Scripts
+The project started from a real operational need: instead of updating each display separately, content can be managed from one place and picked up by the display clients automatically.
 
-In the project directory, you can run:
+## Main features
 
-### `npm start`
+- Add, edit, archive, restore and delete bulletin items
+- Schedule content by start and end date/time
+- Set display duration and priority order
+- Automatic cleanup and re-ranking of expired items
+- Preview screen that follows the same presentation logic as the display screen
+- Full-screen display mode for kiosk-style clients
+- Image upload with basic file validation
+- Central server so multiple display clients can read the same content
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Tech stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+**Frontend:** React, React Router  
+**Backend:** Node.js, Express  
+**Storage:** JSON-based post storage and local image files  
+**Other:** Multer, REST endpoints
 
-### `npm test`
+## Project structure
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```text
+client/   React administration, preview and display screens
+server/   Express API, scheduling logic and image handling
+```
 
-### `npm run build`
+Runtime bulletin data and uploaded images are intentionally excluded from the repository. The server creates an empty `posts.json` file on first run.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Running locally
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Server
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+cd server
+npm install
+npm start
+```
 
-### `npm run eject`
+The API runs on `http://localhost:4000` by default.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Client
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+cd client
+npm install
+npm start
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+The client runs on `http://localhost:3000` by default.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+For a client running on another machine, set the server address in a local environment file:
 
-## Learn More
+```env
+REACT_APP_SERVER_URL=http://<server-address>:4000
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Then restart the React development server.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Notes
 
-### Code Splitting
+This repository contains a cleaned portfolio version of the project. It does not include internal factory data, network addresses or production content.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+The application was developed as a working prototype and was tested with multiple client computers receiving updates from the same server.

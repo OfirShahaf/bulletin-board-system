@@ -12,8 +12,7 @@
   "dependencies": {
     "cors": "^2.8.5",
     "express": "^5.1.0",
-    "fs": "^0.0.1-security",
     "multer": "^2.0.1"
   },
-  "description": ""
+  "description": "Backend API for the bulletin board system"
 }

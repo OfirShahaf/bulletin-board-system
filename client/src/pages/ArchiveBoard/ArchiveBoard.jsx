@@ -1,3 +1,4 @@
+import { API_BASE } from '../../config';
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { X } from 'lucide-react';
@@ -10,7 +11,7 @@ function ArchiveBoard() {
   const navigate = useNavigate();
 
   const fetchArchived = () => {
-    fetch('http://localhost:4000/archive')
+    fetch(`${API_BASE}/archive`)
       .then((res) => res.json())
       .then((data) => setArchived(data))
       .catch((err) => {
@@ -36,7 +37,7 @@ function ArchiveBoard() {
   };
 
   const handleDelete = (title) => {
-    fetch(`http://localhost:4000/archive/${title}`, {
+    fetch(`${API_BASE}/archive/${title}`, {
       method: 'DELETE'
     })
       .then(res => res.json())
@@ -120,7 +121,7 @@ function ArchiveBoard() {
               <X size={24} color="#fff" />
             </button>
             <img
-              src={previewPost.image.startsWith('http') ? previewPost.image : `http://localhost:4000${previewPost.image}`}
+              src={previewPost.image.startsWith('http') ? previewPost.image : `${API_BASE}${previewPost.image}`}
               alt={previewPost.title}
               className="preview-image"
             />

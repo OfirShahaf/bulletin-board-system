@@ -1,3 +1,4 @@
+import { API_BASE } from '../../config';
 import React, { useEffect, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import './RestorePost.css';
@@ -16,7 +17,7 @@ function RestorePost() {
 
   // טעינת נתוני המודעה מהשרת לפי כותרת
   useEffect(() => {
-    fetch(`http://localhost:4000/archive/${encodeURIComponent(title)}`)
+    fetch(`${API_BASE}/archive/${encodeURIComponent(title)}`)
       .then((res) => {
         if (!res.ok) throw new Error('מודעה לא נמצאה');
         return res.json();
@@ -30,7 +31,7 @@ function RestorePost() {
         setDuration(found.duration);
 
         // שליפת כמות מודעות פעילות בלבד (archived === false)
-        fetch('http://localhost:4000/posts')
+        fetch(`${API_BASE}/posts`)
           .then(res => res.json())
           .then(posts => {
             const activePosts = posts.filter(p => !p.archived);
@@ -59,7 +60,7 @@ function RestorePost() {
       archived: false 
     };
 
-    fetch(`http://localhost:4000/restore/${encodeURIComponent(title)}`, {
+    fetch(`${API_BASE}/restore/${encodeURIComponent(title)}`, {
       method: 'PUT',
       headers: {
         'Content-Type': 'application/json',

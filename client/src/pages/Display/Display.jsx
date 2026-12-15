@@ -1,6 +1,6 @@
+import { API_BASE } from '../../config';
 import React, { useEffect, useRef, useState } from 'react';
 
-const API_BASE = process.env.REACT_APP_SERVER_URL || 'http://localhost:4000';
 
 function Display() {
   const [posts, setPosts] = useState([]);

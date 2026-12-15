@@ -1,9 +1,9 @@
+import { API_BASE } from '../../config';
 import React, { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { FaPlay, FaPause, FaForward, FaBackward, FaTimes } from 'react-icons/fa';
 import './PreviewScreen.css';
 
-const API_BASE = process.env.REACT_APP_SERVER_URL || 'http://localhost:4000';
 
 export default function PreviewScreen() {
   const [posts, setPosts] = useState([]);

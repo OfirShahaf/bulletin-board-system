@@ -1,3 +1,4 @@
+import { API_BASE } from '../../config';
 import React, { useEffect, useState, useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
 import './ManageBoard.css';
@@ -9,7 +10,7 @@ function ManageBoard() {
 
   const fetchPostsFromServer = useCallback(async () => {
     try {
-      const response = await fetch('http://localhost:4000/posts');
+      const response = await fetch(`${API_BASE}/posts`);
       const allPosts = await response.json();
       const now = new Date();
       const validPosts = allPosts.filter(p => new Date(p.endDate) > now && !p.archived);
@@ -44,7 +45,7 @@ function ManageBoard() {
   };
 
   const handleDelete = () => {
-    fetch('http://localhost:4000/delete', {
+    fetch(`${API_BASE}/delete`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ titles: selectedTitles }),
@@ -63,7 +64,7 @@ function ManageBoard() {
 
   const handleArchive = async (title) => {
     try {
-      const res = await fetch(`http://localhost:4000/archive/${encodeURIComponent(title)}`, {
+      const res = await fetch(`${API_BASE}/archive/${encodeURIComponent(title)}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ archived: true }),
